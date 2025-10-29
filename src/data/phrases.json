@@ -1,0 +1,120 @@
+[
+  {
+    "id": "w1_en",
+    "week": 1,
+    "language": "en",
+    "text_original": "How are you?",
+    "text_ptbr": "Como você está?"
+  },
+  {
+    "id": "w1_es",
+    "week": 1,
+    "language": "es",
+    "text_original": "¿Cómo estás?",
+    "text_ptbr": "Como você está?"
+  },
+  {
+    "id": "w1_fr",
+    "week": 1,
+    "language": "fr",
+    "text_original": "Bonjour!",
+    "text_ptbr": "Olá! (Bom dia!)"
+  },
+  {
+    "id": "w1_it",
+    "week": 1,
+    "language": "it",
+    "text_original": "Ciao!",
+    "text_ptbr": "Olá! (Oi! / Tchau!)"
+  },
+
+  
+  {
+    "id": "w2_en",
+    "week": 2,
+    "language": "en",
+    "text_original": "Thank you very much.",
+    "text_ptbr": "Muito obrigado(a)."
+  },
+  {
+    "id": "w2_es",
+    "week": 2,
+    "language": "es",
+    "text_original": "Muchas gracias.",
+    "text_ptbr": "Muito obrigado(a)."
+  },
+  {
+    "id": "w2_fr",
+    "week": 2,
+    "language": "fr",
+    "text_original": "Merci beaucoup.",
+    "text_ptbr": "Muito obrigado(a)."
+  },
+  {
+    "id": "w2_it",
+    "week": 2,
+    "language": "it",
+    "text_original": "Grazie mille.",
+    "text_ptbr": "Muito obrigado(a)."
+  },
+
+ 
+  {
+    "id": "w3_en",
+    "week": 3,
+    "language": "en",
+    "text_original": "How much does it cost?",
+    "text_ptbr": "Quanto custa isso?"
+  },
+  {
+    "id": "w3_es",
+    "week": 3,
+    "language": "es",
+    "text_original": "¿Cuánto cuesta?",
+    "text_ptbr": "Quanto custa?"
+  },
+  {
+    "id": "w3_fr",
+    "week": 3,
+    "language": "fr",
+    "text_original": "C'est combien?",
+    "text_ptbr": "Quanto é?"
+  },
+  {
+    "id": "w3_it",
+    "week": 3,
+    "language": "it",
+    "text_original": "Quanto costa?",
+    "text_ptbr": "Quanto custa?"
+  },
+
+  
+  {
+    "id": "w4_en",
+    "week": 4,
+    "language": "en",
+    "text_original": "Goodbye.",
+    "text_ptbr": "Adeus."
+  },
+  {
+    "id": "w4_es",
+    "week": 4,
+    "language": "es",
+    "text_original": "Adiós.",
+    "text_ptbr": "Adeus."
+  },
+  {
+    "id": "w4_fr",
+    "week": 4,
+    "language": "fr",
+    "text_original": "Au revoir.",
+    "text_ptbr": "Adeus (Até logo)."
+  },
+  {
+    "id": "w4_it",
+    "week": 4,
+    "language": "it",
+    "text_original": "Arrivederci.",
+    "text_ptbr": "Adeus (Até nos vermos novamente)."
+  }
+]
